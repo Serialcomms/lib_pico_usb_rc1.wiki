@@ -298,4 +298,4 @@ a further 3.0 KB.
 
 ## Licence
 
-BSD-3-Clause.
+BSD-3-Clause, see [LICENSE](https://github.com/Serialcomms/lib_pico_usb_rc1/blob/main/lib_pico_ipv4/LICENSE).
